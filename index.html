@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="AWS Career Operating System — Executive Cloud Architect Career Command Centre">
+  <meta name="theme-color" content="#0B1220">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="AWS Career OS">
+  <meta name="mobile-web-app-capable" content="yes">
+
+  <title>AWS Career OS</title>
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <!-- NAV BAR -->
+  <nav class="nav-bar" role="navigation" aria-label="Main navigation">
+    <div class="nav-logo">AWS Career <span>OS</span></div>
+    <div class="nav-tabs" role="tablist">
+      <div class="nav-tab active" id="tab-overview"  role="tab" aria-selected="true"  aria-controls="pg-overview"  onclick="switchPage('overview')"  tabindex="0" onkeydown="if(event.key==='Enter')switchPage('overview')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        Overview
+      </div>
+      <div class="nav-tab" id="tab-roadmap"   role="tab" aria-selected="false" aria-controls="pg-roadmap"   onclick="switchPage('roadmap')"   tabindex="0" onkeydown="if(event.key==='Enter')switchPage('roadmap')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M12 19h4.5a3.5 3.5 0 0 0 0-7h-8a3.5 3.5 0 0 1 0-7H12"/></svg>
+        Roadmap
+      </div>
+      <div class="nav-tab" id="tab-missions"  role="tab" aria-selected="false" aria-controls="pg-missions"  onclick="switchPage('missions')"  tabindex="0" onkeydown="if(event.key==='Enter')switchPage('missions')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        Missions
+      </div>
+      <div class="nav-tab" id="tab-certs"     role="tab" aria-selected="false" aria-controls="pg-certs"     onclick="switchPage('certs')"     tabindex="0" onkeydown="if(event.key==='Enter')switchPage('certs')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3m-4 14v-6m-3 3l3-3 3 3"/></svg>
+        Certifications
+      </div>
+      <div class="nav-tab" id="tab-portfolio" role="tab" aria-selected="false" aria-controls="pg-portfolio" onclick="switchPage('portfolio')" tabindex="0" onkeydown="if(event.key==='Enter')switchPage('portfolio')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+        Portfolio
+      </div>
+      <div class="nav-tab" id="tab-progress"  role="tab" aria-selected="false" aria-controls="pg-progress"  onclick="switchPage('progress')"  tabindex="0" onkeydown="if(event.key==='Enter')switchPage('progress')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        Progress
+      </div>
+      <div class="nav-tab" id="tab-rules"     role="tab" aria-selected="false" aria-controls="pg-rules"     onclick="switchPage('rules')"     tabindex="0" onkeydown="if(event.key==='Enter')switchPage('rules')">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+        Rules
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="status-pill">Phase 4 Active</div>
+    </div>
+  </nav>
+
+  <!-- INSTALL BANNER (shown when PWA install is available) -->
+  <div id="install-banner" role="banner" aria-label="Install app">
+    <p><strong>Install AWS Career OS</strong> — works offline, opens like an app on any device</p>
+    <button class="install-btn" onclick="triggerInstall()">Install app</button>
+    <button class="banner-close" onclick="dismissInstallBanner()" aria-label="Dismiss install banner">&times;</button>
+  </div>
+
+  <!-- UTILITY BAR -->
+  <div class="utility-bar" role="toolbar" aria-label="Progress utilities">
+    <span>Progress</span>
+    <button class="util-btn" onclick="exportProgress()" title="Download progress as JSON">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Export
+    </button>
+    <button class="util-btn" onclick="importProgress()" title="Upload a previously exported JSON">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+      Import
+    </button>
+    <button class="util-btn danger" onclick="confirmReset()" title="Reset all checkbox progress">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.01"/></svg>
+      Reset
+    </button>
+    <div class="progress-summary" id="progress-summary" aria-live="polite"></div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content" role="main">
+
+    <div id="pg-overview"  class="page active" role="tabpanel" aria-labelledby="tab-overview"></div>
+    <div id="pg-roadmap"   class="page"         role="tabpanel" aria-labelledby="tab-roadmap"></div>
+    <div id="pg-missions"  class="page"         role="tabpanel" aria-labelledby="tab-missions"></div>
+    <div id="pg-certs"     class="page"         role="tabpanel" aria-labelledby="tab-certs"></div>
+    <div id="pg-portfolio" class="page"         role="tabpanel" aria-labelledby="tab-portfolio"></div>
+    <div id="pg-progress"  class="page"         role="tabpanel" aria-labelledby="tab-progress"></div>
+    <div id="pg-rules"     class="page"         role="tabpanel" aria-labelledby="tab-rules"></div>
+
+  </main>
+
+</div><!-- /.app-shell -->
+
+<!-- CONFIRM RESET DIALOG -->
+<div id="confirm-overlay" class="confirm-overlay" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+  <div class="confirm-box">
+    <div class="confirm-title" id="confirm-title">Reset all progress?</div>
+    <div class="confirm-body">
+      This will clear all completed action checkboxes. Your content, phases, projects, certs, and data are not affected — only the checkbox state is cleared. Export your progress first if you want a backup.
+    </div>
+    <div class="confirm-actions">
+      <button class="confirm-cancel" onclick="cancelReset()">Cancel</button>
+      <button class="confirm-ok" onclick="doReset()">Reset progress</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
